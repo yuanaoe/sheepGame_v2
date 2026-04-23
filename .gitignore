@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# 数据采集输出（体积大，本地重跑即可）
+raw/
+auto/
+failures/
+debug/
+Debug/
+
+# 训练数据 / 中间产物
+crops/
+dataset/
+dataset_auto/
+dataset_split/
+
+# YOLO 训练输出
+runs/*/
+runs/*.pt
+*.pt
+
+# 诊断截图
+debug_init*.png
+
+# 临时文件
+*.log
+*.jsonl
+tmp_*.db
+v8_key_*.log
+_resume.log
+train.log
+
+# Claude 本地设置
+.claude/settings.local.json

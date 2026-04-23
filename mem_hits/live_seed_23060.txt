@@ -1,0 +1,6 @@
+# NON-ZERO mapSeed quads
+
+# mapSeed2 strings
+
+
+# serverMapPlayInfo contexts (0)

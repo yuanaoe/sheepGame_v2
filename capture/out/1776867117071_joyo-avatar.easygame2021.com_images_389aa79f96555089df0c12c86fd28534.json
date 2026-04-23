@@ -1,0 +1,38 @@
+{
+  "ts": 1776867117071,
+  "url": "https://joyo-avatar.easygame2021.com/images/389aa79f96555089df0c12c86fd28534",
+  "method": "GET",
+  "request_headers": {
+    "Host": "joyo-avatar.easygame2021.com",
+    "Connection": "keep-alive",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 MicroMessenger/7.0.20.1781(0x6700143B) NetType/WIFI MiniProgramEnv/Windows WindowsWechat/WMPF WindowsWechat(0x63090a13) UnifiedPCWindowsWechat(0xf254181d) XWEB/19201",
+    "Origin": "https://servicewechat.com",
+    "Accept": "image/wxpic,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+    "Sec-Fetch-Site": "cross-site",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Dest": "image",
+    "Referer": "https://servicewechat.com/wx141bfb9b73c970a9/459/page-frame.html",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache"
+  },
+  "request_body": null,
+  "status": 200,
+  "response_headers": {
+    "Last-Modified": "Sat, 27 Apr 2024 12:18:56 GMT",
+    "Etag": "\"389aa79f96555089df0c12c86fd28534\"",
+    "Content-Type": "image/jpeg",
+    "Date": "Wed, 03 Dec 2025 02:31:41 GMT",
+    "Server": "tencent-cos",
+    "x-cos-hash-crc64ecma": "5655881634361121577",
+    "x-cos-request-id": "NjkyZmExMGRfOTVhZDY0MDlfZWMyNl8xNWMwYzI2OA==",
+    "Content-Length": "8975",
+    "Accept-Ranges": "bytes",
+    "X-NWS-LOG-UUID": "5060671477732295870",
+    "Connection": "keep-alive",
+    "X-Cache-Lookup": "Cache Hit",
+    "Access-Control-Allow-Origin": "*"
+  },
+  "response_body": "<binary 8975B>"
+}

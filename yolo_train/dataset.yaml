@@ -1,0 +1,20 @@
+path: C:/Users/metis/Downloads/sheepGame_v2/yolo_train/dataset
+train: images/train
+val: images/val
+names:
+  0: 刷子
+  1: 奶瓶
+  2: 开口剪刀
+  3: 手套
+  4: 树桩
+  5: 毛线球
+  6: 水桶
+  7: 玉米
+  8: 白花椰菜
+  9: 白菜
+  10: 篝火
+  11: 耙子
+  12: 胡萝卜
+  13: 草
+  14: 草捆
+  15: 金铃

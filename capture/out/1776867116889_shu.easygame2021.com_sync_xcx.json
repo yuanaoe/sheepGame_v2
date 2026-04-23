@@ -1,0 +1,53 @@
+{
+  "ts": 1776867116889,
+  "url": "https://shu.easygame2021.com/sync_xcx",
+  "method": "POST",
+  "request_headers": {
+    "Host": "shu.easygame2021.com",
+    "Connection": "keep-alive",
+    "Content-Length": "284",
+    "TA-Integration-Extra": "wechat",
+    "TA-Integration-Count": "1",
+    "TA-Integration-Type": "MG",
+    "TA-Integration-Version": "3.3.2",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 MicroMessenger/7.0.20.1781(0x6700143B) NetType/WIFI MiniProgramEnv/Windows WindowsWechat/WMPF WindowsWechat(0x63090a13) UnifiedPCWindowsWechat(0xf254181d) XWEB/19201",
+    "xweb_xhr": "1",
+    "Content-Type": "application/json",
+    "Accept": "*/*",
+    "Sec-Fetch-Site": "cross-site",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Dest": "empty",
+    "Referer": "https://servicewechat.com/wx141bfb9b73c970a9/459/page-frame.html",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache"
+  },
+  "request_body": {
+    "data": [
+      {
+        "#type": "user_set",
+        "#time": "2026-04-22 22:11:54.574",
+        "#distinct_id": "5332241191-1776853506894",
+        "#account_id": "632bbfc3c94ad51bae483dcf",
+        "properties": {},
+        "#uuid": "97c5d8e9-c0b7-4332-b35a-96e5d76e115c"
+      }
+    ],
+    "#app_id": "3a32e65098c4422ba0a85b8fa52ae770",
+    "#flush_time": 1776867114574
+  },
+  "status": 200,
+  "response_headers": {
+    "Date": "Wed, 22 Apr 2026 14:11:56 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "10",
+    "Connection": "keep-alive",
+    "Set-Cookie": "tgw_l7_route=84b913a9089494a17de7df9ea6ba017e; Expires=Wed, 22-Apr-2026 14:12:24 GMT; Path=/; sameSite=None; Secure",
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "*"
+  },
+  "response_body": {
+    "code": 0
+  }
+}

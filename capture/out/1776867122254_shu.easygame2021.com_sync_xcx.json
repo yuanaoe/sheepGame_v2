@@ -1,0 +1,85 @@
+{
+  "ts": 1776867122254,
+  "url": "https://shu.easygame2021.com/sync_xcx",
+  "method": "POST",
+  "request_headers": {
+    "Host": "shu.easygame2021.com",
+    "Connection": "keep-alive",
+    "Content-Length": "992",
+    "TA-Integration-Extra": "wechat",
+    "TA-Integration-Count": "1",
+    "TA-Integration-Type": "MG",
+    "TA-Integration-Version": "3.3.2",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 MicroMessenger/7.0.20.1781(0x6700143B) NetType/WIFI MiniProgramEnv/Windows WindowsWechat/WMPF WindowsWechat(0x63090a13) UnifiedPCWindowsWechat(0xf254181d) XWEB/19201",
+    "xweb_xhr": "1",
+    "Content-Type": "application/json",
+    "Accept": "*/*",
+    "Sec-Fetch-Site": "cross-site",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Dest": "empty",
+    "Referer": "https://servicewechat.com/wx141bfb9b73c970a9/459/page-frame.html",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache"
+  },
+  "request_body": {
+    "data": [
+      {
+        "#type": "track",
+        "#time": "2026-04-22 22:12:00.767",
+        "#distinct_id": "5332241191-1776853506894",
+        "#account_id": "632bbfc3c94ad51bae483dcf",
+        "#event_name": "game_start",
+        "properties": {
+          "#zone_offset": 8,
+          "#lib": "MG",
+          "#lib_version": "3.3.2",
+          "#device_id": "6161766671-1776853506894",
+          "#network_type": "wifi",
+          "#manufacturer": "microsoft",
+          "#device_model": "microsoft",
+          "#screen_width": 558,
+          "#screen_height": 996,
+          "#os": "Windows",
+          "#os_version": "Unknown",
+          "#mp_platform": "wechat",
+          "#app_version": "1.6.1111",
+          "#scene": 1256,
+          "env": "onlineWx",
+          "buildNumber": 1111,
+          "wxVersion": "4.1.8.29",
+          "wxSDKVersion": "3.15.2",
+          "registerTime": "2022-09-22 09:52:03.000",
+          "user_id": "632bbfc3c94ad51bae483dcf",
+          "total_ad_num": 0,
+          "amount": 0,
+          "coin": 225,
+          "diamond": 2545,
+          "skin": 3,
+          "planet_id": 0,
+          "segment": 1,
+          "game_type": 3,
+          "stage_id": "046ef1bab26e5b9bfe2473ded237b572_1ebdb21be08a16f254cec499846679b3",
+          "map_seed": "177679156647"
+        },
+        "#uuid": "bbda60cf-4cc1-4c07-98f3-818df07e3792"
+      }
+    ],
+    "#app_id": "3a32e65098c4422ba0a85b8fa52ae770",
+    "#flush_time": 1776867120767
+  },
+  "status": 200,
+  "response_headers": {
+    "Date": "Wed, 22 Apr 2026 14:12:02 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "10",
+    "Connection": "keep-alive",
+    "Set-Cookie": "tgw_l7_route=efa9b95f8de9df9e2e70f4b4ce1bbf2c; Expires=Wed, 22-Apr-2026 14:12:30 GMT; Path=/; sameSite=None; Secure",
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "*"
+  },
+  "response_body": {
+    "code": 0
+  }
+}
